@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #display{
+            border: 2px solid black;
+            border-radius: 5px;
+            height: 100px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Arrays en javascript</h1>
+    <div id="display">
+
+    </div>
+    <script>
+        let cursos= ["1ESO","2ESO","3ESO","4ESO","5ESO","6ESO",];
+        cursos.push("Di ESO8");//agrega un elemento
+        /*cursos.pop();
+        cursos.pop();
+        cursos.unshift("6ESO");
+        cursos.shift();
+        cursos.shift();
+        cursos.splice(2,2);
+        cursos.sort();*/
+        alert (cursos.indexOf("elpepe"));
+
+        for (let alumno of cursos){
+          document.getElementById("display").innerHTML=
+          document.getElementById("display").innerHTML+","+alumno
+        }
+    </script>
+</body>
+</html>
